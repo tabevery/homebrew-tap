@@ -1,6 +1,6 @@
 cask "tabevery" do
-  version "1.0.29"
-  sha256 "a7dc76142facb671a239a83a0f6cb761311c14c9be29dce7f715c56f15da4ab1"
+  version "1.0.30"
+  sha256 "7dea524774df4844128683c896a189539a6ba99413c53396cbc7aebec97dd317"
 
   url "https://tabevery.com/dl/TabEvery-#{version}.dmg"
   name "TabEvery"
